@@ -1,0 +1,32 @@
+#main {
+  background-color: rgba(236, 233, 46, 0.918);
+  width: 350px;
+  height: 250px;
+  position: relative;
+}
+#one,
+#two {
+  background-color: blue;
+  height: 100px;
+  width: 100px;
+}
+#two {
+  position: absolute;
+  bottom: 0px;
+}
+#three,
+#four {
+  background-color: blue;
+  width: 200px;
+  height: 100px;
+}
+#three {
+  position: absolute;
+  right: 0px;
+  top: 0px;
+}
+#four {
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+}
